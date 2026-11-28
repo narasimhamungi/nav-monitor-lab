@@ -1,16 +1,12 @@
-# nav-monitor-lab
+# NAV loan on a listed private equity portfolio
 
 [![CI](https://github.com/narasimhamungi/nav-monitor-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/narasimhamungi/nav-monitor-lab/actions/workflows/ci.yml)
 
-Underwrites and monitors an illustrative NAV loan on a real, published private equity portfolio. It reads
-a listed vehicle's monthly holdings from the UK regulatory archive, reads its sponsors' track records from a
-public pension fund's disclosure, sizes and stresses a loan with
-[fund-finance-lab](https://github.com/narasimhamungi/fund-finance-lab), rolls stale marks forward with listed
-markets, tests that estimate against the vehicle's own history, calibrates the pace of exits from the cash
-the vehicle reports receiving, and writes a memo with a rule-based recommendation. When the publishers release new data, one command re-runs everything and reports what changed.
+Underwrites and monitors an illustrative NAV loan on a real, published private equity portfolio: NB Private Equity Partners (NBPE). It reads the vehicle's monthly holdings from the UK regulatory archive and its sponsors' track records from CalPERS' public disclosure, sizes and stresses a loan with [fund-finance-lab](https://github.com/narasimhamungi/fund-finance-lab), rolls stale marks forward with listed markets, tests that estimate against the vehicle's own history, calibrates the pace of exits from the cash the vehicle reports receiving, and writes a memo with a rule-based recommendation. When the publishers release new data, one command re-runs everything and reports what changed.
 
-> Illustrative analysis on public data. The loan terms are assumptions, not observed market terms. Not a
-> rating, not a valuation, not advice.
+> Illustrative analysis on public data. The loan terms are assumptions, not observed market terms. Not a rating, not a valuation, not advice.
+
+[![One-page overview](docs/overview.png)](docs/overview.pdf)
 
 ## What it found on the shipped data
 
@@ -59,7 +55,7 @@ Run on NB Private Equity Partners (NBPE) holdings as of 31 August 2026, CalPERS 
 | It screens private debt managers | No. Private equity only (see `docs/decisions.md`, D-02) |
 | It is manager due diligence | No. It is quantitative screening of one investor's public table |
 
-## Quick start
+## Run it
 
 ```powershell
 py -m venv .venv
@@ -67,6 +63,7 @@ py -m venv .venv
 pip install -e ".[test]"
 pytest -q
 navmon run --data data/sample --out outputs/check     # offline, on the shipped data
+python scripts/build_overview.py                      # the one-page overview in docs/, from outputs/sample
 navmon check-sources                                  # which live sources answer from this machine
 navmon update                                         # fetch the latest and re-run
 ```
