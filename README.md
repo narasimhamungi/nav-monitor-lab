@@ -1,8 +1,8 @@
 # NAV loan on a listed private equity portfolio
 
-[![CI](https://github.com/narasimhamungi/nav-monitor-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/narasimhamungi/nav-monitor-lab/actions/workflows/ci.yml)
+[![CI](https://github.com/narasimhamungi/pe-nav-loan-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/narasimhamungi/pe-nav-loan-monitor/actions/workflows/ci.yml)
 
-Underwrites and monitors an illustrative NAV loan on a real, published private equity portfolio: NB Private Equity Partners (NBPE). It reads the vehicle's monthly holdings from the UK regulatory archive and its sponsors' track records from CalPERS' public disclosure, sizes and stresses a loan with [fund-finance-lab](https://github.com/narasimhamungi/fund-finance-lab), rolls stale marks forward with listed markets, tests that estimate against the vehicle's own history, calibrates the pace of exits from the cash the vehicle reports receiving, and writes a memo with a rule-based recommendation. When the publishers release new data, one command re-runs everything and reports what changed.
+Underwrites and monitors an illustrative NAV loan on a real, published private equity portfolio: NB Private Equity Partners (NBPE). It reads the vehicle's monthly holdings from the UK regulatory archive and its sponsors' track records from CalPERS' public disclosure, sizes and stresses a loan with [fund-finance-stress-models](https://github.com/narasimhamungi/fund-finance-stress-models), rolls stale marks forward with listed markets, tests that estimate against the vehicle's own history, calibrates the pace of exits from the cash the vehicle reports receiving, and writes a memo with a rule-based recommendation. When the publishers release new data, one command re-runs everything and reports what changed.
 
 > Illustrative analysis on public data. The loan terms are assumptions, not observed market terms. Not a rating, not a valuation, not advice.
 

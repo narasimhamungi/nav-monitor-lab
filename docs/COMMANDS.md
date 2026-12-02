@@ -5,7 +5,7 @@ PowerShell, from the repository root. Lines starting `#` are comments.
 ## 1. Install (once)
 
 ```powershell
-git clone https://github.com/narasimhamungi/nav-monitor-lab.git
+git clone https://github.com/narasimhamungi/pe-nav-loan-monitor.git
 cd nav-monitor-lab
 
 py -m venv .venv
